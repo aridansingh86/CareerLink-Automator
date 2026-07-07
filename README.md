@@ -50,18 +50,5 @@ npm run dev
 
 ---
 
-## 🎓 Interview Questions & Answers
 
-**Q: What is OAuth2 and why did you use it?**
-* **A:** "OAuth2 is an authorization framework that lets applications gain limited access to user accounts without exposing their passwords. I used it for the Gmail API to ensure that even if my database were compromised, a hacker would never find a real user password."
-
-**Q: How do you handle asynchronous operations in Node.js?**
-* **A:** "I use `async/await`. It makes the code more readable and easier to debug compared to nested callbacks. I always wrap these in `try/catch` blocks to handle potential network errors gracefully."
-
-**Q: Why use Multer instead of just reading the file on the frontend?**
-* **A:** "Browsers cannot directly send email attachments. The file must first be uploaded to a secure backend server. Multer processes the file and allows the backend to then attach it to a Nodemailer message."
-
----
-
-## 🛡️ License
-Built by [Your Name] for [Internship Project Name].
+Built by Aridaman singh rathore 
